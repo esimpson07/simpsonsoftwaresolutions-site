@@ -1,6 +1,8 @@
 /* Shared helpers for the demo sites. Each demo keeps its own brand styles inline. */
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body { margin: 0; overflow-x: clip; }
+/* Each page's background fills the window even when its content is short */
+body > div:first-child { min-height: 100vh !important; min-height: 100dvh !important; }
 img, svg { max-width: 100%; }
 input, select, textarea, button { max-width: 100%; min-width: 0; }
 [style*="display:grid"] > *, form[data-zip] > label { min-width: 0; }
