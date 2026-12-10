@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night Kitchen Ramen | Demo by Simpson Software Solutions</title>
+<meta name="description" content="Demo ramen truck site: tap-to-order menu, weekly stops and catering.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../demo.css">
+<style>
+a{color:#F5F3EE}a:hover{color:#FF8A70}
+
+</style>
+<script src="../demo.js" defer></script>
+</head>
+<body>
+<div style="background:#121212;color:#F5F3EE;font-family:'Zen Kaku Gothic New',sans-serif;min-height:100%">
+<div class="ss-banner" data-noprint><span>Demo site by <a href="../../index.html">Simpson Software Solutions</a> · invented business, sample data</span><span><a href="index.html">Other versions</a> · <a href="../../index.html#demos">All demos</a></span></div>
+<div style="max-width:1200px;margin:0 auto;padding:0 40px">
+<header style="display:flex;justify-content:space-between;align-items:center;padding:24px 0;gap:16px;flex-wrap:wrap">
+<div style="display:flex;align-items:center;gap:12px"><span style="width:28px;height:28px;border-radius:50%;background:#E0482F"></span><span style="font-family:'Dela Gothic One',sans-serif;font-weight:400;font-size:18px;letter-spacing:1px">NIGHT KITCHEN</span></div>
+<nav style="display:flex;gap:28px;font-size:16px;flex-wrap:wrap"><a href="#order">Order</a><a href="#schedule">This week</a><a href="#catering">Catering</a></nav>
+</header>
+<section style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:40px;padding:48px 0 64px;align-items:center">
+<div style="grid-column:span 7">
+<h1 style="margin:0;font-family:'Dela Gothic One',sans-serif;font-weight:400;font-size:88px;line-height:0.98;letter-spacing:-2px">Ramen<br>and<br>gyoza.</h1>
+<p style="margin:28px 0 0;font-size:21px;line-height:1.5;max-width:500px;color:#D6D3CC">Open evenings, Wednesday through Saturday. Order ahead and pick up at the window.</p>
+</div>
+<div style="grid-column:span 5;display:flex;justify-content:center">
+<div style="width:360px;height:360px;border-radius:50%;background:#E0482F;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#121212;text-align:center">
+<p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:14px">TONIGHT · THU</p>
+<p style="margin:8px 0;font-family:'Dela Gothic One',sans-serif;font-weight:400;font-size:30px;line-height:1.1">100 Main St.<br>lot</p>
+<p style="margin:0;font-size:20px;font-weight:700">5 pm – 10 pm</p>
+</div>
+</div>
+</section>
+<section id="order" data-cart style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px;padding:40px 0;border-top:1px solid #3A3A3A">
+<div style="grid-column:span 8">
+<p style="margin:0 0 16px;font-family:'IBM Plex Mono',monospace;font-size:14px;color:#FF8A70">01 · ORDER</p>
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px">
+<button style="font:inherit;text-align:left;padding:16px;min-height:120px;background:#F5F3EE;color:#121212;border:0;display:flex;flex-direction:column;justify-content:space-between" data-add="Tonkotsu|15" aria-label="Add Tonkotsu, $15"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px">01</span><span style="font-weight:700;font-size:17px">Tonkotsu</span><span style="font-family:'IBM Plex Mono',monospace">$15</span></button>
+<button style="font:inherit;text-align:left;padding:16px;min-height:120px;background:#F5F3EE;color:#121212;border:0;display:flex;flex-direction:column;justify-content:space-between" data-add="Spicy miso|15" aria-label="Add Spicy miso, $15"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px">02</span><span style="font-weight:700;font-size:17px">Spicy miso</span><span style="font-family:'IBM Plex Mono',monospace">$15</span></button>
+<button style="font:inherit;text-align:left;padding:16px;min-height:120px;background:#F5F3EE;color:#121212;border:0;display:flex;flex-direction:column;justify-content:space-between" data-add="Shoyu chicken|14" aria-label="Add Shoyu chicken, $14"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px">03</span><span style="font-weight:700;font-size:17px">Shoyu chicken</span><span style="font-family:'IBM Plex Mono',monospace">$14</span></button>
+<button style="font:inherit;text-align:left;padding:16px;min-height:120px;background:#F5F3EE;color:#121212;border:0;display:flex;flex-direction:column;justify-content:space-between" data-add="Mushroom shio|14" aria-label="Add Mushroom shio, $14"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px">04</span><span style="font-weight:700;font-size:17px">Mushroom shio</span><span style="font-family:'IBM Plex Mono',monospace">$14</span></button>
+<button style="font:inherit;text-align:left;padding:16px;min-height:120px;background:#2A2A2A;color:#F5F3EE;border:0;display:flex;flex-direction:column;justify-content:space-between" data-add="Pork gyoza ×6|7" aria-label="Add Pork gyoza ×6, $7"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px">05</span><span style="font-weight:700;font-size:17px">Pork gyoza ×6</span><span style="font-family:'IBM Plex Mono',monospace">$7</span></button>
+<button style="font:inherit;text-align:left;padding:16px;min-height:120px;background:#2A2A2A;color:#F5F3EE;border:0;display:flex;flex-direction:column;justify-content:space-between" data-add="Karaage|8" aria-label="Add Karaage, $8"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px">06</span><span style="font-weight:700;font-size:17px">Karaage</span><span style="font-family:'IBM Plex Mono',monospace">$8</span></button>
+<button style="font:inherit;text-align:left;padding:16px;min-height:120px;background:#2A2A2A;color:#F5F3EE;border:0;display:flex;flex-direction:column;justify-content:space-between" data-add="Extra egg|2" aria-label="Add Extra egg, $2"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px">07</span><span style="font-weight:700;font-size:17px">Extra egg</span><span style="font-family:'IBM Plex Mono',monospace">$2</span></button>
+<button style="font:inherit;text-align:left;padding:16px;min-height:120px;background:#2A2A2A;color:#8C8A85;border:0;display:flex;flex-direction:column;justify-content:space-between" disabled><span style="font-family:'IBM Plex Mono',monospace;font-size:13px">08</span><span style="font-weight:700;font-size:17px">Black garlic oil</span><span style="font-family:'IBM Plex Mono',monospace">Sold out</span></button>
+</div>
+</div>
+<div style="grid-column:span 4;align-self:start;background:#F5F3EE;color:#121212;padding:24px;border-top:8px dotted #121212">
+<p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px">02 · YOUR ORDER · NO. 0001</p>
+<div data-lines data-empty="Tap a tile to add it." data-btn-style="font:inherit;min-width:44px;min-height:44px;border:1px solid #121212;background:#FFFFFF;color:#121212" style="margin-top:18px;font-size:18px;display:flex;flex-direction:column;gap:6px"></div>
+<div style="border-top:1px dashed #121212;margin:16px 0;padding-top:12px;display:flex;justify-content:space-between;font-weight:700;font-size:18px"><span>Pickup</span><span style="text-align:right">About 20 min after you pay</span></div>
+<button style="width:100%;font:inherit;font-weight:700;font-size:18px;padding:16px;border:0;background:#121212;color:#F5F3EE" data-checkout="Demo checkout: payment would go through the truck's own Stripe account. No order was placed.">Pay <span data-total>$0.00</span> · Stripe</button>
+<p style="margin:10px 0 0;font-size:14px;color:#4A4844">Demo checkout. Real payments go to the truck's Stripe account.</p>
+</div>
+</section>
+<section id="schedule" style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;padding:40px 0;border-top:1px solid #3A3A3A">
+<div style="padding:0 16px 0 0"><p style="margin:0;font-family:'IBM Plex Mono',monospace;color:#FF8A70;font-size:13px">TUE</p><p style="margin:6px 0 0;font-size:17px">Closed</p></div>
+<div style="padding:0 16px;border-left:1px solid #3A3A3A"><p style="margin:0;font-family:'IBM Plex Mono',monospace;color:#FF8A70;font-size:13px">WED</p><p style="margin:6px 0 0;font-size:17px">200 Example Ave.</p></div>
+<div style="padding:0 16px;border-left:1px solid #3A3A3A;background:#2A2A2A"><p style="margin:0;font-family:'IBM Plex Mono',monospace;color:#FF8A70;font-size:13px">THU · TODAY</p><p style="margin:6px 0 0;font-size:17px">100 Main St.</p></div>
+<div style="padding:0 16px;border-left:1px solid #3A3A3A"><p style="margin:0;font-family:'IBM Plex Mono',monospace;color:#FF8A70;font-size:13px">FRI</p><p style="margin:6px 0 0;font-size:17px">300 Sample Rd.</p></div>
+<div style="padding:0 16px;border-left:1px solid #3A3A3A"><p style="margin:0;font-family:'IBM Plex Mono',monospace;color:#FF8A70;font-size:13px">SAT</p><p style="margin:6px 0 0;font-size:17px">Sample Industrial Park</p></div>
+</section>
+<section id="catering" style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:40px;padding:48px 0 72px;border-top:1px solid #3A3A3A">
+<div style="grid-column:span 5"><h2 style="margin:0;font-family:'Dela Gothic One',sans-serif;font-weight:400;font-size:40px;line-height:1.05">Catering</h2><p style="font-size:18px;line-height:1.5;color:#D6D3CC">We bring the truck to your event. 30 bowls minimum.</p></div>
+<form data-demo-form="Thanks! Your request is in. We'll reply within one business day." style="grid-column:span 7;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px">
+<label style="display:flex;flex-direction:column;gap:6px;font-size:15px">Name<input style="font:inherit;font-size:17px;padding:12px;background:#1E1E1E;color:#F5F3EE;border:1px solid #6B6B6B"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:15px">Email<input style="font:inherit;font-size:17px;padding:12px;background:#1E1E1E;color:#F5F3EE;border:1px solid #6B6B6B" placeholder="you@example.com"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:15px">Date<input type="date" style="color-scheme:dark;font:inherit;font-size:17px;padding:12px;background:#1E1E1E;color:#F5F3EE;border:1px solid #6B6B6B"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:15px">Bowls<input style="font:inherit;font-size:17px;padding:12px;background:#1E1E1E;color:#F5F3EE;border:1px solid #6B6B6B" type="number" min="30" placeholder="80"></label>
+<button style="grid-column:span 2;font:inherit;font-weight:700;font-size:18px;padding:16px;border:0;background:#E0482F;color:#121212">Request the truck</button>
+</form>
+</section>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tío Lalo's Tacos | Demo by Simpson Software Solutions</title>
+<meta name="description" content="Demo food truck site: menu, weekly stops, order ahead and catering.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Familjen+Grotesk:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../demo.css">
+<style>
+a{color:#2B3FD6}a:hover{color:#1B1B3A}
+
+</style>
+<script src="../demo.js" defer></script>
+</head>
+<body>
+<div style="background:#F4EFE4;color:#1B1B3A;font-family:'Familjen Grotesk',sans-serif;min-height:100%">
+<div class="ss-banner" data-noprint><span>Demo site by <a href="../../index.html">Simpson Software Solutions</a> · invented business, sample data</span><span><a href="index.html">Other versions</a> · <a href="../../index.html#demos">All demos</a></span></div>
+<div style="max-width:1200px;margin:0 auto;padding:0 40px">
+<header style="display:flex;justify-content:space-between;align-items:center;padding:24px 0;gap:16px;flex-wrap:wrap">
+<div style="font-family:Bungee,sans-serif;font-size:24px;letter-spacing:0;background:#F2789E;color:#1B1B3A;padding:4px 14px;transform:rotate(-2deg)">TÍO LALO'S</div>
+<nav style="display:flex;gap:28px;font-weight:600;font-size:17px;align-items:center;flex-wrap:wrap"><a href="#menu" style="color:#1B1B3A">Menu</a><a href="#schedule" style="color:#1B1B3A">Where we are</a><a href="#catering" style="color:#1B1B3A">Catering</a><a href="#menu" style="background:#2B3FD6;color:#FFFFFF;padding:12px 20px;text-decoration:none">Order ahead</a></nav>
+</header>
+<section style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;padding:24px 0 48px;border-bottom:3px solid #1B1B3A">
+<div style="grid-column:span 8">
+<h1 style="margin:0;font-family:Bungee,sans-serif;font-weight:400;font-size:92px;line-height:1;text-transform:uppercase">Tacos,<br><span style="color:#2B3FD6">tortas and</span><br>birria.</h1>
+<p style="margin:24px 0 0;font-size:21px;max-width:520px;line-height:1.4">Order ahead on your phone and pick up at the window. The menu and this week's stops are below.</p>
+</div>
+<div style="grid-column:span 4;align-self:end;background:#1B1B3A;color:#F4EFE4;padding:28px">
+<p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;color:#F7B7CA">TODAY · THURSDAY</p>
+<p style="margin:10px 0 4px;font-family:Bungee,sans-serif;font-size:30px;line-height:1.1">100 Main St.</p>
+<p style="margin:0 0 20px;font-size:18px">11:00 am – 2:00 pm</p>
+<a href="#menu" style="display:block;text-align:center;background:#F4EFE4;color:#1B1B3A;padding:14px;font-weight:600;text-decoration:none">Order for pickup →</a>
+</div>
+</section>
+<section id="schedule" style="padding:40px 0;border-bottom:3px solid #1B1B3A">
+<h2 style="margin:0 0 20px;font-family:Bungee,sans-serif;font-weight:400;font-size:36px;text-transform:uppercase">This week</h2>
+<div style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;border:2px solid #1B1B3A">
+<div style="padding:16px;border-right:2px solid #1B1B3A"><p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px">MON</p><p style="margin:8px 0 0;font-weight:600">Closed</p></div>
+<div style="padding:16px;border-right:2px solid #1B1B3A"><p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px">TUE</p><p style="margin:8px 0 0;font-weight:600">Sample Industrial Park</p><p style="margin:4px 0 0;font-size:15px">10:30–1:30</p></div>
+<div style="padding:16px;border-right:2px solid #1B1B3A"><p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px">WED</p><p style="margin:8px 0 0;font-weight:600">200 Example Ave.</p><p style="margin:4px 0 0;font-size:15px">11–2</p></div>
+<div style="padding:16px;border-right:2px solid #1B1B3A;background:#F2789E"><p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px">THU · TODAY</p><p style="margin:8px 0 0;font-weight:600">100 Main St.</p><p style="margin:4px 0 0;font-size:15px">11–2</p></div>
+<div style="padding:16px;border-right:2px solid #1B1B3A"><p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px">FRI</p><p style="margin:8px 0 0;font-weight:600">300 Sample Rd. lot</p><p style="margin:4px 0 0;font-size:15px">5–9 pm</p></div>
+<div style="padding:16px"><p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px">SAT</p><p style="margin:8px 0 0;font-weight:600">Farmers market</p><p style="margin:4px 0 0;font-size:15px">8–noon</p></div>
+</div>
+</section>
+<section id="menu" data-cart style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:40px;padding:40px 0;border-bottom:3px solid #1B1B3A">
+<div style="grid-column:span 7">
+<h2 style="margin:0 0 20px;font-family:Bungee,sans-serif;font-weight:400;font-size:36px;text-transform:uppercase">Menu</h2>
+<div style="display:flex;flex-direction:column;font-size:19px">
+<div style="display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dashed #1B1B3A"><span><strong>Al pastor</strong> · pineapple, onion, cilantro</span><span style="display:flex;gap:12px;align-items:center;flex:none"><span style="font-family:'IBM Plex Mono',monospace">$3.50</span><button data-add="Al pastor|3.50" aria-label="Add Al pastor" style="font:inherit;font-weight:600;font-size:16px;min-height:44px;padding:8px 14px;border:2px solid #1B1B3A;background:#FFFFFF;color:#1B1B3A">Add</button></span></div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dashed #1B1B3A"><span><strong>Carne asada</strong> · grilled chuck, salsa verde</span><span style="display:flex;gap:12px;align-items:center;flex:none"><span style="font-family:'IBM Plex Mono',monospace">$3.75</span><button data-add="Carne asada|3.75" aria-label="Add Carne asada" style="font:inherit;font-weight:600;font-size:16px;min-height:44px;padding:8px 14px;border:2px solid #1B1B3A;background:#FFFFFF;color:#1B1B3A">Add</button></span></div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dashed #1B1B3A"><span><strong>Birria</strong> · with consomé for dipping</span><span style="display:flex;gap:12px;align-items:center;flex:none"><span style="font-family:'IBM Plex Mono',monospace">$4.25</span><button data-add="Birria|4.25" aria-label="Add Birria" style="font:inherit;font-weight:600;font-size:16px;min-height:44px;padding:8px 14px;border:2px solid #1B1B3A;background:#FFFFFF;color:#1B1B3A">Add</button></span></div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dashed #1B1B3A"><span><strong>Hongos</strong> · roasted mushroom, queso fresco</span><span style="display:flex;gap:12px;align-items:center;flex:none"><span style="font-family:'IBM Plex Mono',monospace">$3.50</span><button data-add="Hongos|3.50" aria-label="Add Hongos" style="font:inherit;font-weight:600;font-size:16px;min-height:44px;padding:8px 14px;border:2px solid #1B1B3A;background:#FFFFFF;color:#1B1B3A">Add</button></span></div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dashed #1B1B3A"><span><strong>Elote</strong> · cotija, lime, chile</span><span style="display:flex;gap:12px;align-items:center;flex:none"><span style="font-family:'IBM Plex Mono',monospace">$4.00</span><button data-add="Elote|4.00" aria-label="Add Elote" style="font:inherit;font-weight:600;font-size:16px;min-height:44px;padding:8px 14px;border:2px solid #1B1B3A;background:#FFFFFF;color:#1B1B3A">Add</button></span></div>
+<div style="display:flex;justify-content:space-between;gap:16px;padding:12px 0"><span><strong>Agua fresca</strong> · horchata or jamaica</span><span style="display:flex;gap:12px;align-items:center;flex:none"><span style="font-family:'IBM Plex Mono',monospace">$3.00</span><button data-add="Agua fresca|3.00" aria-label="Add Agua fresca" style="font:inherit;font-weight:600;font-size:16px;min-height:44px;padding:8px 14px;border:2px solid #1B1B3A;background:#FFFFFF;color:#1B1B3A">Add</button></span></div>
+</div>
+</div>
+<div id="order" style="grid-column:span 5;border:3px solid #1B1B3A;background:#FFFFFF;padding:24px;align-self:start">
+<p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;color:#2B3FD6">YOUR ORDER · PICKUP AT 100 MAIN ST.</p>
+<div data-lines data-empty="Nothing yet. Tap Add next to a menu item." data-btn-style="font:inherit;min-width:44px;min-height:44px;border:2px solid #1B1B3A;background:#FFFFFF;color:#1B1B3A" style="margin-top:16px;font-size:18px;display:flex;flex-direction:column;gap:6px"></div>
+<p style="margin:20px 0 8px;font-weight:600">Pickup time</p>
+<div data-toggle style="display:flex;gap:8px;flex-wrap:wrap">
+<button style="font:inherit;font-size:16px;padding:10px 14px;border:2px solid #1B1B3A;background:#FFFFFF;color:#1B1B3A">11:45</button>
+<button style="font:inherit;font-size:16px;padding:10px 14px;border:2px solid #1B1B3A;background:#1B1B3A;color:#FFFFFF" aria-pressed="true">12:00</button>
+<button style="font:inherit;font-size:16px;padding:10px 14px;border:2px solid #1B1B3A;background:#FFFFFF;color:#1B1B3A">12:15</button>
+</div>
+<button style="margin-top:20px;width:100%;font:inherit;font-weight:600;font-size:18px;padding:16px;border:0;background:#2B3FD6;color:#FFFFFF" data-checkout="Demo checkout: payment would go through the truck's own Square account. No order was placed.">Checkout · <span data-total>$0.00</span></button>
+<p style="margin:10px 0 0;font-size:14px">Payment would go through the truck's own Square account.</p>
+</div>
+</section>
+<section id="catering" style="display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:40px;padding:40px 0 64px">
+<div style="grid-column:span 5">
+<h2 style="margin:0;font-family:Bungee,sans-serif;font-weight:400;font-size:36px;text-transform:uppercase">Catering</h2>
+<p style="font-size:19px;line-height:1.45">For events of 40 guests or more. Send the details and we'll reply with a quote.</p>
+</div>
+<form data-demo-form="Thanks! Your catering request is in. We'll reply within one business day." style="grid-column:span 7;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
+<label style="display:flex;flex-direction:column;gap:6px;font-weight:600">Name<input style="font:inherit;padding:12px;border:2px solid #1B1B3A;background:#FFFFFF"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-weight:600">Event date<input style="font:inherit;padding:12px;border:2px solid #1B1B3A;background:#FFFFFF" type="date"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-weight:600">Guests<input style="font:inherit;padding:12px;border:2px solid #1B1B3A;background:#FFFFFF" type="number" min="40" placeholder="75"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-weight:600">Email<input style="font:inherit;padding:12px;border:2px solid #1B1B3A;background:#FFFFFF" placeholder="you@example.com"></label>
+<button style="grid-column:span 2;font:inherit;font-weight:600;font-size:18px;padding:16px;border:0;background:#F2789E;color:#1B1B3A">Request catering quote</button>
+</form>
+</section>
+</div>
+</div>
+</body>
+</html>

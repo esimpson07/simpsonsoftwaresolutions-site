@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northbend Machine Works · Job travelers | Demo by Simpson Software Solutions</title>
+<meta name="description" content="Demo job tracker styled as shop travelers: routing, sign-offs, notes and export.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Barlow+Semi+Condensed:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../demo.css">
+<style>
+a{color:#1C3D6E}a:hover{color:#2B2F31}
+a.is-sel{outline:4px solid #E8B931;outline-offset:0}
+</style>
+<script src="../demo.js" defer></script>
+</head>
+<body>
+<div style="background:#2B2F31;color:#2B2F31;font-family:'Barlow Semi Condensed',sans-serif;min-height:100%">
+<div class="ss-banner" data-noprint><span>Demo site by <a href="../../index.html">Simpson Software Solutions</a> · invented business, sample data</span><span><a href="index.html">Other versions</a> · <a href="../../index.html#demos">All demos</a></span></div>
+<section data-view="login" style="min-height:calc(100vh - 42px);display:flex;align-items:center;justify-content:center;padding:40px 20px">
+<form data-login autocomplete="off" style="width:100%;max-width:440px;background:#F3E7C4;padding:32px;display:flex;flex-direction:column;gap:14px;color:#2B2F31;border-top:10px solid #E8B931">
+<p style="margin:0;font-weight:700;font-size:20px;letter-spacing:2px">NORTHBEND MACHINE WORKS</p>
+<h1 style="margin:0;font-size:36px;font-weight:700;line-height:1.05">Customer job board</h1>
+<p style="margin:0;font-family:'Special Elite',monospace;font-size:16px;line-height:1.6">See where your parts are on the floor, who signed off each step, and the drawings on file. Demo: the sample login is filled in.</p>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:16px;font-weight:600">Account email<input type="email" value="jane.doe@example.com" style="font:inherit;padding:12px;border:1px solid #2B2F31;background:#FFFBEA"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:16px;font-weight:600">Password<input type="password" value="demo-password" style="font:inherit;padding:12px;border:1px solid #2B2F31;background:#FFFBEA"></label>
+<button type="submit" style="font:inherit;font-weight:700;font-size:18px;padding:14px;border:0;background:#2B2F31;color:#F3E7C4">Sign in</button>
+<p style="margin:0;font-size:15px">Need an account? Call <a href="tel:+15555550193">(555) 555-0193</a>.</p>
+</form>
+</section>
+<div data-view="app" hidden>
+<header style="padding:16px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;color:#F3E7C4">
+<div><span style="font-weight:700;font-size:24px;letter-spacing:2px">NORTHBEND MACHINE WORKS</span><span style="font-family:'Special Elite',monospace;font-size:14px;margin-left:12px;color:#D8CFB4">customer job board</span></div>
+<div style="display:flex;gap:14px;align-items:center;font-size:16px;flex-wrap:wrap"><span>Signed in: Sample Ag Co. · jane.doe@example.com</span><a href="#signin" data-signout style="color:#F3E7C4">Sign out</a><button style="font:inherit;font-weight:700;background:#F3E7C4;color:#2B2F31;border:0;padding:10px 16px" data-export="[data-job]" data-filename="northbend-jobs-sample.csv">Export all (CSV)</button></div>
+</header>
+<div style="display:flex;flex-wrap:wrap;gap:24px;padding:4px 28px 28px">
+<div style="flex:1 1 360px;display:flex;flex-direction:column;gap:12px">
+<p style="margin:0;color:#D8CFB4;font-size:15px;letter-spacing:2px">YOUR TRAVELERS · 4</p>
+<a href="#" role="button" class="is-sel" data-job='{"title": "NB-0001 · Hydraulic manifold block", "sub": "PO 00001 · Dwg DWG-0001 rev A · 6061-T6 · qty 40", "due": "Dec 14", "steps": [["10", "Saw cut blanks", "40/40", "DONE · JD 12/6", "done"], ["20", "CNC mill, ops 1–2", "40/40", "DONE · JD 12/9", "done"], ["30", "Deburr + cross-drill", "40/40", "DONE · JD 12/10", "done"], ["40", "Inspect, first article", "12/40", "IN PROGRESS", "now"], ["50", "Clear anodize (outside)", "0/40", "—", "todo"], ["60", "Pack + ship", "0/40", "—", "todo"]], "notes": [["12/10 · John Doe (shop)", "First 12 parts passed inspection. Report attached."], ["12/10 · Jane Doe", "Can 20 ship Friday as a partial order?"]], "files": [["DWG-0001_revA.pdf"], ["Inspection_NB-0001.pdf"]]}' style="display:block;background:#F3E7C4;padding:14px 16px;text-decoration:none;color:#2B2F31;outline:4px solid #E8B931;position:relative"><div style="display:flex;justify-content:space-between"><strong style="font-size:20px">NB-0001</strong><span style="font-family:'Special Elite',monospace">due 12/14</span></div><p style="margin:2px 0 0;font-size:16px">Hydraulic manifold block · qty 40</p><span style="position:absolute;right:14px;bottom:10px;border:2px solid #1C3D6E;color:#1C3D6E;font-weight:700;padding:2px 8px;transform:rotate(-6deg);font-size:14px">AT INSPECTION</span></a>
+<a href="#" role="button" data-job='{"title": "NB-0002 · Pivot pin, 4140 HT", "sub": "PO 00002 · Dwg DWG-0002 rev B · 4140 steel · qty 300", "due": "Dec 11", "steps": [["10", "Saw cut bar", "300/300", "DONE · JD 12/2", "done"], ["20", "CNC lathe", "300/300", "DONE · JD 12/5", "done"], ["30", "Heat treat (outside)", "300/300", "DONE · JD 12/8", "done"], ["40", "Inspect", "300/300", "DONE · JD 12/9", "done"], ["50", "Pack + ship", "300/300", "SHIPPED 12/10", "done"]], "notes": [["12/10 · John Doe (shop)", "Shipped by freight on 2 skids."]], "files": [["DWG-0002_revB.pdf"], ["Packing_list_NB-0002.pdf"]]}' style="display:block;background:#F3E7C4;padding:14px 16px;text-decoration:none;color:#2B2F31;position:relative"><div style="display:flex;justify-content:space-between"><strong style="font-size:20px">NB-0002</strong><span style="font-family:'Special Elite',monospace">due 12/11</span></div><p style="margin:2px 0 0;font-size:16px">Pivot pin, 4140 HT · qty 300</p><span style="position:absolute;right:14px;bottom:10px;border:2px solid #1E5631;color:#1E5631;font-weight:700;padding:2px 8px;transform:rotate(4deg);font-size:14px">SHIPPED 12/10</span></a>
+<a href="#" role="button" data-job='{"title": "NB-0003 · Gearbox cover plate", "sub": "PO 00003 · Dwg DWG-0003 rev A · A36 plate · qty 12", "due": "Dec 19", "steps": [["10", "Order plate stock", "0/12", "WAITING ON MATERIAL", "now"], ["20", "Saw cut blanks", "0/12", "—", "todo"], ["30", "CNC mill", "0/12", "—", "todo"], ["40", "Inspect", "0/12", "—", "todo"], ["50", "Pack + ship", "0/12", "—", "todo"]], "notes": [["12/9 · John Doe (shop)", "Plate stock arrives 12/12. Still on track for 12/19."]], "files": [["DWG-0003_revA.pdf"]]}' style="display:block;background:#F3E7C4;padding:14px 16px;text-decoration:none;color:#2B2F31;position:relative"><div style="display:flex;justify-content:space-between"><strong style="font-size:20px">NB-0003</strong><span style="font-family:'Special Elite',monospace">due 12/19</span></div><p style="margin:2px 0 0;font-size:16px">Gearbox cover plate · qty 12</p><span style="position:absolute;right:14px;bottom:10px;border:2px solid #9B1C1C;color:#9B1C1C;font-weight:700;padding:2px 8px;transform:rotate(-3deg);font-size:14px">WAITING ON MATERIAL</span></a>
+<a href="#" role="button" data-job='{"title": "NB-0004 · Weld fixture plate", "sub": "PO 00004 · Dwg DWG-0004 rev C · 6061-T6 · qty 2", "due": "Dec 22", "steps": [["10", "Saw cut blanks", "2/2", "DONE · JD 12/8", "done"], ["20", "CNC mill", "1/2", "ON THE MILL", "now"], ["30", "Inspect", "0/2", "—", "todo"], ["40", "Deliver", "0/2", "—", "todo"]], "notes": [["12/10 · John Doe (shop)", "First plate is done. The second one is on the mill now."]], "files": [["DWG-0004_revC.pdf"]]}' style="display:block;background:#F3E7C4;padding:14px 16px;text-decoration:none;color:#2B2F31;position:relative"><div style="display:flex;justify-content:space-between"><strong style="font-size:20px">NB-0004</strong><span style="font-family:'Special Elite',monospace">due 12/22</span></div><p style="margin:2px 0 0;font-size:16px">Weld fixture plate · qty 2</p><span style="position:absolute;right:14px;bottom:10px;border:2px solid #4A4F52;color:#4A4F52;font-weight:700;padding:2px 8px;transform:rotate(5deg);font-size:14px">ON THE MILL</span></a>
+</div>
+<article data-jobpanel aria-live="polite" style="flex:999 1 600px;min-width:0;background:#F3E7C4;padding:28px;background-image:repeating-linear-gradient(#F3E7C4 0 31px,#E3D5AE 31px 32px);position:relative">
+<span style="position:absolute;top:-10px;left:60px;width:90px;height:24px;background:#B9BCBE" aria-hidden="true"></span>
+<div style="display:flex;justify-content:space-between;align-items:start;gap:16px;flex-wrap:wrap;border-bottom:3px double #2B2F31;padding-bottom:12px">
+<div><p style="margin:0;font-size:14px;letter-spacing:3px">JOB TRAVELER</p><h1 data-f="title" style="margin:4px 0 0;font-size:40px;font-weight:700;line-height:1">NB-0001 · Hydraulic manifold block</h1><p data-f="sub" style="margin:6px 0 0;font-family:'Special Elite',monospace;font-size:16px">PO 00001 · Dwg DWG-0001 rev A · 6061-T6 · qty 40</p></div>
+<div style="text-align:right"><p style="margin:0;font-size:15px">Promised</p><p style="margin:0;font-weight:700;font-size:30px" data-f="due">Dec 14</p><button style="margin-top:8px;font:inherit;font-weight:700;background:#2B2F31;color:#F3E7C4;border:0;padding:10px 14px;min-height:44px" data-print data-noprint>Print / save PDF</button></div>
+</div>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;margin-top:14px;font-size:17px;min-width:520px">
+<thead><tr style="text-align:left;font-size:14px;letter-spacing:1px"><th style="padding:6px 8px;border-bottom:2px solid #2B2F31">OP</th><th style="padding:6px 8px;border-bottom:2px solid #2B2F31">OPERATION</th><th style="padding:6px 8px;border-bottom:2px solid #2B2F31">QTY DONE</th><th style="padding:6px 8px;border-bottom:2px solid #2B2F31">SIGN-OFF</th></tr></thead>
+<tbody data-f="steps" style="font-family:'Special Elite',monospace">
+<tr><td style="padding:8px">10</td><td style="padding:8px">Saw cut blanks</td><td style="padding:8px">40/40</td><td style="padding:8px"><span style="border:2px solid #1E5631;color:#1E5631;font-weight:700;padding:1px 6px;display:inline-block;transform:rotate(-4deg)">DONE · JD 12/6</span></td></tr>
+<tr><td style="padding:8px">20</td><td style="padding:8px">CNC mill, ops 1–2</td><td style="padding:8px">40/40</td><td style="padding:8px"><span style="border:2px solid #1E5631;color:#1E5631;font-weight:700;padding:1px 6px;display:inline-block;transform:rotate(3deg)">DONE · JD 12/9</span></td></tr>
+<tr><td style="padding:8px">30</td><td style="padding:8px">Deburr + cross-drill</td><td style="padding:8px">40/40</td><td style="padding:8px"><span style="border:2px solid #1E5631;color:#1E5631;font-weight:700;padding:1px 6px;display:inline-block;transform:rotate(-2deg)">DONE · JD 12/10</span></td></tr>
+<tr style="background:#F7E49A"><td style="padding:8px">40</td><td style="padding:8px">Inspect, first article</td><td style="padding:8px">12/40</td><td style="padding:8px"><span style="border:2px solid #1C3D6E;color:#1C3D6E;font-weight:700;padding:1px 6px;display:inline-block">IN PROGRESS</span></td></tr>
+<tr><td style="padding:8px">50</td><td style="padding:8px">Clear anodize (outside)</td><td style="padding:8px">0/40</td><td style="padding:8px">—</td></tr>
+<tr><td style="padding:8px">60</td><td style="padding:8px">Pack + ship</td><td style="padding:8px">0/40</td><td style="padding:8px">—</td></tr>
+</tbody></table></div>
+<div style="display:flex;flex-wrap:wrap;gap:24px;margin-top:20px">
+<div style="flex:2 1 300px"><p style="margin:0 0 6px;font-weight:700;letter-spacing:2px;font-size:14px">NOTES</p><p data-f="notes" style="margin:0;font-family:'Special Elite',monospace;font-size:16px;line-height:2">12/10 · John Doe (shop): First 12 parts passed inspection. Report attached.<br>12/10 · Jane Doe: Can 20 ship Friday as a partial order?</p><form data-note data-noprint style="display:flex;gap:8px;margin-top:8px"><input aria-label="Add a note" style="flex:1;font:inherit;padding:10px;border:1px solid #2B2F31;background:#FFFBEA" placeholder="Add a note for the shop"><button style="font:inherit;font-weight:700;border:0;background:#2B2F31;color:#F3E7C4;padding:10px 14px" type="submit">Post</button></form></div>
+<div style="flex:1 1 200px"><p style="margin:0 0 6px;font-weight:700;letter-spacing:2px;font-size:14px">ATTACHED</p>
+<div data-f="files"><a href="#" data-msg="Demo: attachments are placeholders, not real files." style="display:block;background:#FFFBEA;border:1px solid #2B2F31;padding:10px;margin-bottom:8px;font-family:'Special Elite',monospace">▤ DWG-0001_revA.pdf</a>
+<a href="#" data-msg="Demo: attachments are placeholders, not real files." style="display:block;background:#FFFBEA;border:1px solid #2B2F31;padding:10px;font-family:'Special Elite',monospace">▤ Inspection_NB-0001.pdf</a></div></div>
+</div>
+<template data-t="step-done"><tr><td style="padding:8px">{0}</td><td style="padding:8px">{1}</td><td style="padding:8px">{2}</td><td style="padding:8px"><span style="border:2px solid #1E5631;color:#1E5631;font-weight:700;padding:1px 6px;display:inline-block;transform:rotate(-3deg)">{3}</span></td></tr></template>
+<template data-t="step-now"><tr style="background:#F7E49A"><td style="padding:8px">{0}</td><td style="padding:8px">{1}</td><td style="padding:8px">{2}</td><td style="padding:8px"><span style="border:2px solid #1C3D6E;color:#1C3D6E;font-weight:700;padding:1px 6px;display:inline-block">{3}</span></td></tr></template>
+<template data-t="step-todo"><tr><td style="padding:8px">{0}</td><td style="padding:8px">{1}</td><td style="padding:8px">{2}</td><td style="padding:8px">{3}</td></tr></template>
+<template data-t="notes"><span style="display:block">{0}: {1}</span></template>
+<template data-t="files"><a href="#" data-msg="Demo: attachments are placeholders, not real files." style="display:block;background:#FFFBEA;border:1px solid #2B2F31;padding:10px;margin-bottom:8px;font-family:'Special Elite',monospace">▤ {0}</a></template>
+</article>
+</div>
+</div>
+</div>
+</body>
+</html>

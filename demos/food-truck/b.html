@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brickyard Biscuit Wagon | Demo by Simpson Software Solutions</title>
+<meta name="description" content="Demo breakfast truck site: menu board, weekly route, order ahead and catering.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rye&family=Merriweather:wght@400;700;900&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../demo.css">
+<style>
+a{color:#7A3B12}a:hover{color:#1E1D1B}
+
+</style>
+<script src="../demo.js" defer></script>
+</head>
+<body>
+<div style="background:#FBF6EA;color:#1E1D1B;font-family:Merriweather,serif;min-height:100%">
+<div class="ss-banner" data-noprint><span>Demo site by <a href="../../index.html">Simpson Software Solutions</a> · invented business, sample data</span><span><a href="index.html">Other versions</a> · <a href="../../index.html#demos">All demos</a></span></div>
+<header style="max-width:1200px;margin:0 auto;padding:20px 40px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
+<div style="display:flex;align-items:center;gap:14px">
+<div style="width:56px;height:56px;border-radius:50%;background:#F2B705;border:3px solid #1E1D1B;display:flex;align-items:center;justify-content:center;font-family:Rye,serif;font-size:22px">BB</div>
+<div><div style="font-family:Rye,serif;font-size:24px;line-height:1">Brickyard</div><div style="font-weight:600;font-size:13px;letter-spacing:3px">BISCUIT WAGON</div></div>
+</div>
+<nav style="display:flex;gap:24px;align-items:center;font-weight:600;flex-wrap:wrap"><a href="#menu" style="color:#1E1D1B">Menu</a><a href="#route" style="color:#1E1D1B">Route</a><a href="#catering" style="color:#1E1D1B">Catering</a><a href="tel:+15555550142" style="color:#1E1D1B">(555) 555-0142</a></nav>
+</header>
+<section style="max-width:1200px;margin:0 auto;padding:16px 40px 48px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:40px;align-items:center">
+<div style="grid-column:span 5">
+<h1 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:62px;line-height:1.08">Breakfast biscuits and coffee.</h1>
+<p style="margin:20px 0 28px;font-size:20px;line-height:1.5">Biscuit sandwiches, sausage gravy and drip coffee. Order ahead or walk up.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a href="#menu" style="background:#1E1D1B;color:#F2B705;padding:16px 24px;font-weight:900;text-decoration:none;border-radius:999px">Order ahead</a><a href="#route" style="border:2px solid #1E1D1B;color:#1E1D1B;padding:14px 24px;font-weight:900;text-decoration:none;border-radius:999px">Where's the wagon?</a></div>
+</div>
+<div id="menu" style="grid-column:span 7;background:#1E1D1B;background-image:repeating-linear-gradient(0deg,#1E1D1B 0 6px,#262522 6px 8px);border:14px solid #6B4A2B;padding:28px 36px;color:#FFFFFF;font-family:'IBM Plex Mono',monospace;font-weight:500;letter-spacing:2px;text-transform:uppercase;font-size:18px">
+<p style="margin:0 0 18px;text-align:center;color:#F2B705;letter-spacing:6px">Menu</p>
+<button data-add="The Brickyard · egg, cheddar, bacon|7.50" aria-label="Add The Brickyard · egg, cheddar, bacon to order" style="display:flex;justify-content:space-between;width:100%;padding:7px 0;min-height:44px;align-items:center;gap:12px;background:none;border:0;border-bottom:1px dashed #4A4844;color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;text-align:left"><span>The Brickyard · egg, cheddar, bacon</span><span>7.50&nbsp;+</span></button>
+<button data-add="Biscuits &amp; sausage gravy|6.00" aria-label="Add Biscuits &amp; sausage gravy to order" style="display:flex;justify-content:space-between;width:100%;padding:7px 0;min-height:44px;align-items:center;gap:12px;background:none;border:0;border-bottom:1px dashed #4A4844;color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;text-align:left"><span>Biscuits &amp; sausage gravy</span><span>6.00&nbsp;+</span></button>
+<button data-add="Hot honey chicken biscuit|8.75" aria-label="Add Hot honey chicken biscuit to order" style="display:flex;justify-content:space-between;width:100%;padding:7px 0;min-height:44px;align-items:center;gap:12px;background:none;border:0;border-bottom:1px dashed #4A4844;color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;text-align:left"><span>Hot honey chicken biscuit</span><span>8.75&nbsp;+</span></button>
+<button data-add="Apple butter half dozen|9.00" aria-label="Add Apple butter half dozen to order" style="display:flex;justify-content:space-between;width:100%;padding:7px 0;min-height:44px;align-items:center;gap:12px;background:none;border:0;border-bottom:1px dashed #4A4844;color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;text-align:left"><span>Apple butter half dozen</span><span>9.00&nbsp;+</span></button>
+<button data-add="Hash brown boat|4.50" aria-label="Add Hash brown boat to order" style="display:flex;justify-content:space-between;width:100%;padding:7px 0;min-height:44px;align-items:center;gap:12px;background:none;border:0;border-bottom:1px dashed #4A4844;color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;text-align:left"><span>Hash brown boat</span><span>4.50&nbsp;+</span></button>
+<button data-add="Coffee · bottomless|2.50" aria-label="Add Coffee · bottomless to order" style="display:flex;justify-content:space-between;width:100%;padding:7px 0;min-height:44px;align-items:center;gap:12px;background:none;border:0;border-bottom:1px dashed #4A4844;color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;text-align:left"><span>Coffee · bottomless</span><span>2.50&nbsp;+</span></button>
+<p style="margin:18px 0 0;text-align:center;color:#F2B705;font-size:15px">Tap an item to add it to your order. Items can sell out before close.</p>
+</div>
+</section>
+<section id="route" style="background:#1E1D1B;color:#FBF6EA;padding:48px 0">
+<div style="max-width:1200px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:40px">
+<div style="grid-column:span 4"><p style="margin:0;color:#F2B705;font-weight:900;letter-spacing:3px;font-size:14px">THE ROUTE</p><h2 style="margin:8px 0 0;font-family:Rye,serif;font-weight:400;font-size:44px;line-height:1.05">Weekly schedule</h2><p style="font-size:17px;line-height:1.5">Schedule changes are posted here by 6 am.</p></div>
+<div style="grid-column:span 8;display:flex;flex-direction:column">
+<div style="display:grid;grid-template-columns:90px 1fr 140px;gap:16px;padding:16px 0;border-bottom:1px solid #4A4844;font-size:18px"><strong style="color:#F2B705">TUE</strong><span>100 Main St.</span><span style="font-family:'IBM Plex Mono',monospace">6:30–10:30</span></div>
+<div style="display:grid;grid-template-columns:90px 1fr 140px;gap:16px;padding:16px 0;border-bottom:1px solid #4A4844;font-size:18px"><strong style="color:#F2B705">WED</strong><span>Sample Industrial Park</span><span style="font-family:'IBM Plex Mono',monospace">5:30–9:30</span></div>
+<div style="display:grid;grid-template-columns:90px 1fr 140px;gap:16px;padding:16px 0;border-bottom:1px solid #4A4844;font-size:18px;background:#2E2C29"><strong style="color:#F2B705">THU ●</strong><span>200 Example Ave. (today)</span><span style="font-family:'IBM Plex Mono',monospace">6:00–11:00</span></div>
+<div style="display:grid;grid-template-columns:90px 1fr 140px;gap:16px;padding:16px 0;border-bottom:1px solid #4A4844;font-size:18px"><strong style="color:#F2B705">FRI</strong><span>300 Sample Rd.</span><span style="font-family:'IBM Plex Mono',monospace">7:00–11:00</span></div>
+<div style="display:grid;grid-template-columns:90px 1fr 140px;gap:16px;padding:16px 0;font-size:18px"><strong style="color:#F2B705">SAT</strong><span>Farmers market</span><span style="font-family:'IBM Plex Mono',monospace">8:00–noon</span></div>
+</div>
+</div>
+</section>
+<section id="order" data-cart style="max-width:1200px;margin:0 auto;padding:56px 40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px">
+<div style="border:3px solid #1E1D1B;border-radius:20px;padding:24px;background:#FFFFFF"><p style="margin:0;font-family:Rye,serif;font-size:40px;color:#7A3B12">1</p><h3 style="margin:8px 0;font-size:22px">Choose items</h3><div data-lines data-empty="Tap items on the menu board above." data-btn-style="font:inherit;min-width:44px;min-height:44px;border-radius:999px;border:2px solid #1E1D1B;background:#FFFFFF;color:#1E1D1B" style="font-size:16px;line-height:1.5;display:flex;flex-direction:column;gap:6px"></div></div>
+<div style="border:3px solid #1E1D1B;border-radius:20px;padding:24px;background:#FFFFFF"><p style="margin:0;font-family:Rye,serif;font-size:40px;color:#7A3B12">2</p><h3 style="margin:8px 0;font-size:22px">Pick a time</h3><div data-toggle style="display:flex;gap:8px;flex-wrap:wrap"><button style="font:inherit;font-weight:600;padding:10px 14px;border-radius:999px;border:2px solid #1E1D1B;background:#F2B705;color:#1E1D1B">7:15</button><button style="font:inherit;font-weight:600;padding:10px 14px;border-radius:999px;border:2px solid #1E1D1B;background:#FFFFFF;color:#1E1D1B">7:30</button><button style="font:inherit;font-weight:600;padding:10px 14px;border-radius:999px;border:2px solid #1E1D1B;background:#FFFFFF;color:#1E1D1B">7:45</button></div></div>
+<div style="border:3px solid #1E1D1B;border-radius:20px;padding:24px;background:#F2B705"><p style="margin:0;font-family:Rye,serif;font-size:40px">3</p><h3 style="margin:8px 0;font-size:22px">Pay</h3><p style="margin:0 0 14px;font-size:16px;line-height:1.5">Checkout runs through the wagon's own Square account (demo only).</p><button style="font:inherit;font-weight:900;padding:14px 20px;border-radius:999px;border:0;background:#1E1D1B;color:#F2B705" data-checkout="Demo checkout: payment would go through the truck's own Square account. No order was placed.">Checkout · <span data-total>$0.00</span></button></div>
+</section>
+<section id="catering" style="max-width:1200px;margin:0 auto;padding:0 40px 64px">
+<div style="border:3px dashed #1E1D1B;border-radius:20px;padding:32px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px;background:#FFFFFF">
+<div style="grid-column:span 4"><h2 style="margin:0;font-family:Rye,serif;font-weight:400;font-size:36px">Catering</h2><p style="font-size:17px;line-height:1.5">Breakfast catering for groups of 25 or more.</p></div>
+<form data-demo-form="Thanks! Your catering request is in. We'll call or email within one business day." style="grid-column:span 8;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px">
+<label style="display:flex;flex-direction:column;gap:6px;font-weight:600">Name<input style="font:inherit;padding:12px;border:2px solid #1E1D1B;border-radius:10px"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-weight:600">Date<input style="font:inherit;padding:12px;border:2px solid #1E1D1B;border-radius:10px" type="date"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-weight:600">Headcount<input style="font:inherit;padding:12px;border:2px solid #1E1D1B;border-radius:10px" type="number" min="25" placeholder="60"></label>
+<label style="grid-column:span 2;display:flex;flex-direction:column;gap:6px;font-weight:600">Email<input style="font:inherit;padding:12px;border:2px solid #1E1D1B;border-radius:10px" placeholder="you@example.com"></label>
+<button style="align-self:end;font:inherit;font-weight:900;padding:14px;border-radius:999px;border:0;background:#1E1D1B;color:#F2B705">Send request</button>
+</form>
+</div>
+</section>
+</div>
+</body>
+</html>

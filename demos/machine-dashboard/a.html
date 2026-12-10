@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Driftwood Precision · Plant floor | Demo by Simpson Software Solutions</title>
+<meta name="description" content="Demo machine dashboard with live sample data per machine.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600&family=Martian+Mono:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../demo.css">
+<style>
+a{color:#7CC4FF}a:hover{color:#E6EDF3}
+
+</style>
+<script src="../demo.js" defer></script>
+</head>
+<body>
+<div style="background:#0B0F14;color:#E6EDF3;font-family:'Chakra Petch',sans-serif;min-height:100%">
+<div class="ss-banner" data-noprint><span>Demo site by <a href="../../index.html">Simpson Software Solutions</a> · invented business, sample data</span><span><a href="index.html">Other versions</a> · <a href="../../index.html#demos">All demos</a></span></div>
+<div style="padding:20px 28px;display:flex;flex-direction:column;gap:16px">
+<header style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px solid #243040;padding-bottom:16px">
+<div style="display:flex;align-items:baseline;gap:14px;flex-wrap:wrap"><span style="font-weight:600;font-size:20px">DRIFTWOOD PRECISION</span><span style="font-family:'Martian Mono',monospace;font-size:13px;color:#93A1B0">Plant 1 · Cell B · 2nd shift</span></div>
+<div style="display:flex;gap:10px;align-items:center;font-family:'Martian Mono',monospace;font-size:13px;flex-wrap:wrap"><span style="color:#3FD08A">● LIVE · <span data-updated>updated just now</span></span><span style="border:1px solid #F5B83D;color:#F5B83D;padding:4px 8px">SAMPLE DATA</span><button style="font:inherit;background:#131A22;color:#E6EDF3;border:1px solid #243040;padding:8px 12px;min-height:44px" data-msg="Demo: a real dashboard would let you pick any shift or date.">2nd shift ▾</button></div>
+</header>
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px">
+<div style="background:#131A22;border:1px solid #243040;padding:16px"><p style="margin:0;font-size:13px;color:#93A1B0">OEE · shift</p><p style="margin:6px 0 0;font-family:'Martian Mono',monospace;font-size:30px;font-weight:600"><span data-live data-min="76" data-max="81" data-dec="1">78.4</span>%</p><p style="margin:2px 0 0;font-size:13px;color:#3FD08A">▲ 3.1 vs. 1st shift</p></div>
+<div style="background:#131A22;border:1px solid #243040;padding:16px"><p style="margin:0;font-size:13px;color:#93A1B0">Good parts</p><p style="margin:6px 0 0;font-family:'Martian Mono',monospace;font-size:30px;font-weight:600"><span data-count="0.9">1,234</span></p><p style="margin:2px 0 0;font-size:13px;color:#93A1B0">target 1,500 by 11 pm</p></div>
+<div style="background:#131A22;border:1px solid #243040;padding:16px"><p style="margin:0;font-size:13px;color:#93A1B0">Scrap</p><p style="margin:6px 0 0;font-family:'Martian Mono',monospace;font-size:30px;font-weight:600">0.9%</p><p style="margin:2px 0 0;font-size:13px;color:#93A1B0">12 parts</p></div>
+<div style="background:#131A22;border:1px solid #243040;padding:16px"><p style="margin:0;font-size:13px;color:#93A1B0">Machines running</p><p style="margin:6px 0 0;font-family:'Martian Mono',monospace;font-size:30px;font-weight:600">4 / 6</p><p style="margin:2px 0 0;font-size:13px;color:#FF8A8A">1 down · 1 idle</p></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:999 1 640px;min-width:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px">
+<article style="background:#131A22;border:1px solid #243040;border-top:4px solid #3FD08A;padding:16px"><div style="display:flex;justify-content:space-between"><strong>VMC-01</strong><span style="font-family:'Martian Mono',monospace;font-size:12px;color:#3FD08A">RUNNING</span></div><p style="margin:2px 0 12px;font-size:13px;color:#93A1B0">4-axis mill · OPC UA</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13px;font-family:'Martian Mono',monospace"><div><small style="color:#93A1B0;font-size:11px">SPINDLE</small><br><span data-live data-min="8100" data-max="8400" data-dec="0">8,240</span> rpm</div><div><small style="color:#93A1B0;font-size:11px">CYCLE</small><br>2:41</div><div><small style="color:#93A1B0;font-size:11px">PARTS</small><br><span data-count="0.4">312</span></div><div><small style="color:#93A1B0;font-size:11px">LOAD</small><br><span data-live data-min="58" data-max="70" data-dec="0">64</span>%</div></div><svg viewBox="0 0 200 36" style="width:100%;height:36px;margin-top:10px" aria-hidden="true"><polyline points="0,24 20,20 40,22 60,14 80,16 100,10 120,14 140,8 160,12 180,6 200,9" fill="none" stroke="#3FD08A" stroke-width="2"/></svg></article>
+<article style="background:#131A22;border:1px solid #243040;border-top:4px solid #3FD08A;padding:16px"><div style="display:flex;justify-content:space-between"><strong>VMC-02</strong><span style="font-family:'Martian Mono',monospace;font-size:12px;color:#3FD08A">RUNNING</span></div><p style="margin:2px 0 12px;font-size:13px;color:#93A1B0">5-axis mill · MTConnect</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13px;font-family:'Martian Mono',monospace"><div><small style="color:#93A1B0;font-size:11px">SPINDLE</small><br><span data-live data-min="10400" data-max="10600" data-dec="0">10,500</span> rpm</div><div><small style="color:#93A1B0;font-size:11px">CYCLE</small><br>1:58</div><div><small style="color:#93A1B0;font-size:11px">PARTS</small><br><span data-count="0.5">401</span></div><div><small style="color:#93A1B0;font-size:11px">LOAD</small><br><span data-live data-min="65" data-max="76" data-dec="0">71</span>%</div></div><svg viewBox="0 0 200 36" style="width:100%;height:36px;margin-top:10px" aria-hidden="true"><polyline points="0,18 20,16 40,12 60,14 80,10 100,12 120,8 140,10 160,7 180,9 200,6" fill="none" stroke="#3FD08A" stroke-width="2"/></svg></article>
+<article style="background:#131A22;border:1px solid #243040;border-top:4px solid #FF6B6B;padding:16px"><div style="display:flex;justify-content:space-between"><strong>LATHE-03</strong><span style="font-family:'Martian Mono',monospace;font-size:12px;color:#FF8A8A">DOWN · 14m</span></div><p style="margin:2px 0 12px;font-size:13px;color:#93A1B0">CNC lathe · MTConnect</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13px;font-family:'Martian Mono',monospace"><div><small style="color:#93A1B0;font-size:11px">SPINDLE</small><br>0 rpm</div><div><small style="color:#93A1B0;font-size:11px">CYCLE</small><br>—</div><div><small style="color:#93A1B0;font-size:11px">PARTS</small><br>188</div><div><small style="color:#93A1B0;font-size:11px">ALARM</small><br>2041</div></div><p style="margin:10px 0 0;font-size:13px;color:#FF8A8A">Tool wear limit, T12</p></article>
+<article style="background:#131A22;border:1px solid #243040;border-top:4px solid #3FD08A;padding:16px"><div style="display:flex;justify-content:space-between"><strong>PRESS-04</strong><span style="font-family:'Martian Mono',monospace;font-size:12px;color:#3FD08A">RUNNING</span></div><p style="margin:2px 0 12px;font-size:13px;color:#93A1B0">200-ton press · Modbus TCP</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13px;font-family:'Martian Mono',monospace"><div><small style="color:#93A1B0;font-size:11px">STROKES</small><br><span data-live data-min="23" data-max="25" data-dec="0">24</span> /min</div><div><small style="color:#93A1B0;font-size:11px">CYCLE</small><br>0:02.5</div><div><small style="color:#93A1B0;font-size:11px">PARTS</small><br><span data-count="0.9">2,916</span></div><div><small style="color:#93A1B0;font-size:11px">TONNAGE</small><br><span data-live data-min="178" data-max="186" data-dec="0">182</span> t</div></div></article>
+<article style="background:#131A22;border:1px solid #243040;border-top:4px solid #F5B83D;padding:16px"><div style="display:flex;justify-content:space-between"><strong>VMC-05</strong><span style="font-family:'Martian Mono',monospace;font-size:12px;color:#F5B83D">IDLE · 6m</span></div><p style="margin:2px 0 12px;font-size:13px;color:#93A1B0">3-axis mill · OPC UA</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13px;font-family:'Martian Mono',monospace"><div><small style="color:#93A1B0;font-size:11px">SPINDLE</small><br>0 rpm</div><div><small style="color:#93A1B0;font-size:11px">CYCLE</small><br>3:12</div><div><small style="color:#93A1B0;font-size:11px">PARTS</small><br>96</div><div><small style="color:#93A1B0;font-size:11px">REASON</small><br>Material</div></div></article>
+<article style="background:#131A22;border:1px solid #243040;border-top:4px solid #3FD08A;padding:16px"><div style="display:flex;justify-content:space-between"><strong>WASH-06</strong><span style="font-family:'Martian Mono',monospace;font-size:12px;color:#3FD08A">RUNNING</span></div><p style="margin:2px 0 12px;font-size:13px;color:#93A1B0">Parts washer · MQTT</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13px;font-family:'Martian Mono',monospace"><div><small style="color:#93A1B0;font-size:11px">TEMP</small><br><span data-live data-min="140" data-max="144" data-dec="0">142</span> °F</div><div><small style="color:#93A1B0;font-size:11px">CYCLE</small><br>4:00</div><div><small style="color:#93A1B0;font-size:11px">BASKETS</small><br><span data-count="0.1">38</span></div><div><small style="color:#93A1B0;font-size:11px">PH</small><br><span data-live data-min="9.0" data-max="9.2" data-dec="1">9.1</span></div></div></article>
+</div>
+<aside style="flex:1 1 280px;display:flex;flex-direction:column;gap:12px">
+<div style="background:#131A22;border:1px solid #243040;padding:16px"><p style="margin:0 0 10px;font-size:13px;color:#93A1B0">SHIFT TIMELINE · 3 PM – 11 PM</p><div style="display:flex;flex-direction:column;gap:6px;font-family:'Martian Mono',monospace;font-size:11px">
+<div style="display:flex;align-items:center;gap:8px"><span style="width:62px">VMC-01</span><span style="flex:1;height:12px;background:#3FD08A"></span></div>
+<div style="display:flex;align-items:center;gap:8px"><span style="width:62px">VMC-02</span><span style="flex:1;height:12px;background:#3FD08A"></span></div>
+<div style="display:flex;align-items:center;gap:8px"><span style="width:62px">LATHE-03</span><span style="flex:5;height:12px;background:#3FD08A"></span><span style="flex:1;height:12px;background:#FF6B6B"></span><span style="flex:3;height:12px"></span></div>
+<div style="display:flex;align-items:center;gap:8px"><span style="width:62px">VMC-05</span><span style="flex:4;height:12px;background:#3FD08A"></span><span style="flex:1;height:12px;background:#F5B83D"></span><span style="flex:4;height:12px"></span></div>
+</div></div>
+<div style="background:#131A22;border:1px solid #243040;padding:16px;font-size:14px"><p style="margin:0 0 10px;font-size:13px;color:#93A1B0">EVENTS</p>
+<p style="margin:0 0 8px"><span style="font-family:'Martian Mono',monospace;color:#FF8A8A">19:42</span> LATHE-03 alarm 2041, tool wear</p>
+<p style="margin:0 0 8px"><span style="font-family:'Martian Mono',monospace;color:#F5B83D">19:50</span> VMC-05 idle, waiting on bar stock</p>
+<p style="margin:0"><span style="font-family:'Martian Mono',monospace;color:#93A1B0">19:31</span> PRESS-04 die change done, 11 min</p></div>
+<button style="font:inherit;font-weight:600;background:#E6EDF3;color:#0B0F14;border:0;padding:14px;min-height:48px" data-export="article" data-filename="shift-report-sample.csv">Export shift report (CSV)</button>
+</aside>
+</div>
+</div>
+</div>
+</body>
+</html>

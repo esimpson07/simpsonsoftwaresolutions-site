@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bluestem Auto Body · Repair tracker | Demo by Simpson Software Solutions</title>
+<meta name="description" content="Demo repair tracker: customers look up their car, the front desk runs the board.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Merriweather+Sans:wght@400;600;800&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../demo.css">
+<style>
+h1,h2,.mw{font-family:Merriweather,serif;font-weight:900}
+a{color:#2E3A8C}a:hover{color:#B5462A}
+tr.is-sel{background:#F3EEE1;outline:none}
+tr.is-sel td:first-child{box-shadow:inset 4px 0 0 #2E3A8C}
+</style>
+<script src="../demo.js" defer></script>
+</head>
+<body>
+<div style="background:#EFEBE2;color:#1C1F3A;font-family:'Merriweather Sans',sans-serif;min-height:100%">
+<div class="ss-banner" data-noprint><span>Demo site by <a href="../../index.html">Simpson Software Solutions</a> · invented business, sample data</span><span><a href="index.html">Other versions</a> · <a href="../../index.html#demos">All demos</a></span></div>
+<div style="max-width:1220px;margin:0 auto;padding:24px 28px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap"><div style="display:flex;align-items:center;gap:10px"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 32V12M17 18c-6-2-9-7-9-14 6 2 9 7 9 14zM17 22c5-2 8-6 8-12-5 2-8 6-8 12z" fill="#2E3A8C" stroke="#2E3A8C" stroke-width="2"/></svg><span class="mw" style="font-size:22px">Bluestem Auto Body</span></div><p style="margin:0;font-size:14px;color:#4A4D63">Customer repair tracker and front desk board</p></div>
+<div style="display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start">
+<form data-login="repair" autocomplete="off" style="flex:0 1 300px;background:#2E3A8C;color:#FFFFFF;border-radius:28px;padding:28px 22px;min-height:560px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px" aria-label="Customer sign-in">
+<p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#E9D8A6">1 · SIGN IN</p>
+<h1 style="margin:0;font-size:28px;line-height:1.15;font-family:Merriweather,serif;font-weight:900">Check your repair status</h1>
+<p style="margin:0;font-size:15px;line-height:1.5;color:#DADDF2">Enter the repair number from your estimate and your last name. Sample: BA-0002 and Roe.</p>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">Repair number<input name="repair" autocapitalize="characters" style="font:inherit;font-size:17px;padding:14px;border-radius:14px;border:0" value="BA-0001"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">Last name<input name="last" style="font:inherit;font-size:17px;padding:14px;border-radius:14px;border:0" value="Doe"></label>
+<p data-login-error hidden role="alert" style="margin:0;font-weight:700;color:#FFD9CF">No repair matches that number and last name.</p>
+<button type="submit" style="font:inherit;font-weight:600;font-size:17px;padding:16px;border-radius:14px;border:0;background:#E9D8A6;color:#1C1F3A;margin-top:4px">Show my repair</button>
+<p style="margin:auto 0 0;font-size:14px;color:#DADDF2">Questions? <a href="tel:+15555550175" style="color:#FFFFFF">(555) 555-0175</a></p>
+</form>
+<section style="flex:0 1 320px;background:#FBFAF7;border-radius:28px;padding:24px 20px;min-height:560px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px;border:1px solid #D9D3C4" aria-label="Repair status" data-jobpanel aria-live="polite">
+<p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#8A3218">2 · YOUR REPAIR</p>
+<div><h2 data-f="car" style="margin:0;font-size:22px">2021 Silver SUV</h2><p data-f="sub" style="margin:2px 0 0;font-size:14px;color:#4A4D63">Rear bumper + liftgate · BA-0001</p></div>
+<div style="background:#2E3A8C;color:#FFFFFF;border-radius:18px;padding:16px"><p style="margin:0;font-size:13px;color:#DADDF2">Estimated ready</p><p style="margin:2px 0 0;font-size:26px;font-weight:800" data-f="ready">Fri, Dec 18</p><div style="height:8px;background:#4A56A8;border-radius:99px;margin-top:12px"><div data-f="pct" style="width:62%;height:8px;background:#E9D8A6;border-radius:99px"></div></div></div>
+<ol data-f="steps" style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;font-size:15px">
+<li style="display:flex;gap:10px"><span style="flex:none;width:22px;height:22px;border-radius:50%;background:#2E3A8C"></span><span>Checked in · Dec 7</span></li>
+<li style="display:flex;gap:10px"><span style="flex:none;width:22px;height:22px;border-radius:50%;background:#2E3A8C"></span><span>Insurance approved · Dec 9</span></li>
+<li style="display:flex;gap:10px"><span style="flex:none;width:22px;height:22px;border-radius:50%;background:#2E3A8C"></span><span>Parts arrived · Dec 11</span></li>
+<li style="display:flex;gap:10px;font-weight:600"><span style="flex:none;width:22px;height:22px;border-radius:50%;border:4px solid #B5462A;box-sizing:border-box"></span><span>In paint booth · today</span></li>
+<li style="display:flex;gap:10px;color:#4A4D63"><span style="flex:none;width:22px;height:22px;border-radius:50%;border:2px solid #8C8FA3;box-sizing:border-box"></span><span>Reassembly + detail</span></li>
+</ol>
+<div data-f="notes"><div style="background:#F3EEE1;border-radius:16px;padding:12px;font-size:14px;line-height:1.5"><strong>Note from John Doe</strong><br>Paint is done. Photo attached.</div></div>
+<div data-f="files" style="display:flex;gap:8px"><a href="#" data-msg="Demo: photos and files are placeholders." style="flex:1;height:70px;border-radius:12px;background:#C9CCD8;display:flex;align-items:end;padding:8px;box-sizing:border-box;font-size:12px;color:#1C1F3A">booth_1.jpg</a><a href="#" data-msg="Demo: photos and files are placeholders." style="flex:1;height:70px;border-radius:12px;background:#C9CCD8;display:flex;align-items:end;padding:8px;box-sizing:border-box;font-size:12px;color:#1C1F3A">estimate.pdf</a></div>
+<template data-t="step-done"><li style="display:flex;gap:10px"><span style="flex:none;width:22px;height:22px;border-radius:50%;background:#2E3A8C"></span><span>{0}</span></li></template>
+<template data-t="step-now"><li style="display:flex;gap:10px;font-weight:600"><span style="flex:none;width:22px;height:22px;border-radius:50%;border:4px solid #B5462A;box-sizing:border-box"></span><span>{0}</span></li></template>
+<template data-t="step-todo"><li style="display:flex;gap:10px;color:#4A4D63"><span style="flex:none;width:22px;height:22px;border-radius:50%;border:2px solid #8C8FA3;box-sizing:border-box"></span><span>{0}</span></li></template>
+<template data-t="notes"><div style="background:#F3EEE1;border-radius:16px;padding:12px;font-size:14px;line-height:1.5"><strong>{0}</strong><br>{1}</div></template>
+<template data-t="files"><a href="#" data-msg="Demo: photos and files are placeholders." style="flex:1;height:70px;border-radius:12px;background:#C9CCD8;display:flex;align-items:end;padding:8px;box-sizing:border-box;font-size:12px;color:#1C1F3A">{0}</a></template>
+</section>
+<section style="flex:999 1 420px;min-width:0;background:#FBFAF7;border-radius:20px;padding:22px;border:1px solid #D9D3C4;display:flex;flex-direction:column;gap:14px" aria-label="Front desk board">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><div><p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#8A3218">3 · FRONT DESK</p><h2 style="margin:2px 0 0;font-size:22px;font-weight:800">In the shop · 5 cars</h2></div><button style="font:inherit;font-weight:600;font-size:14px;padding:10px 14px;border-radius:12px;border:2px solid #2E3A8C;background:#FBFAF7;color:#2E3A8C" data-export="table" data-filename="bluestem-board-sample.csv">Export CSV</button></div>
+<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px;min-width:420px">
+<thead><tr style="text-align:left;color:#4A4D63;font-size:12px"><th style="padding:8px 6px;font-weight:600">Repair</th><th style="padding:8px 6px;font-weight:600">Customer</th><th style="padding:8px 6px;font-weight:600">Stage</th><th style="padding:8px 6px;font-weight:600">Due</th></tr></thead>
+<tbody>
+<tr class="is-sel" data-job='{"id": "BA-0001", "last": "Doe", "car": "2021 Silver SUV", "sub": "Rear bumper + liftgate · BA-0001", "ready": "Fri, Dec 18", "pct": "62%", "steps": [["Checked in · Dec 7", "done"], ["Insurance approved · Dec 9", "done"], ["Parts arrived · Dec 11", "done"], ["In paint booth · today", "now"], ["Reassembly + detail", "todo"]], "notes": [["Note from John Doe", "Paint is done. Photo attached."]], "files": [["booth_1.jpg"], ["estimate.pdf"]]}' style="border-top:1px solid #E4DFD2"><td style="padding:10px 6px;font-weight:600"><button aria-label="Show BA-0001 in the customer view" style="font:inherit;font-weight:700;background:none;border:0;padding:4px 0;color:#2E3A8C;text-decoration:underline;text-underline-offset:3px">BA-0001</button></td><td style="padding:10px 6px">Doe</td><td style="padding:10px 6px"><span style="background:#F6DCD3;color:#7A2A14;padding:3px 9px;border-radius:99px;font-weight:600">Paint</span></td><td style="padding:10px 6px">Dec 18</td></tr>
+<tr data-job='{"id": "BA-0002", "last": "Roe", "car": "2019 Blue Sedan", "sub": "Front fender + headlight · BA-0002", "ready": "Tue, Dec 22", "pct": "30%", "steps": [["Checked in · Dec 8", "done"], ["Insurance approved · Dec 10", "done"], ["Waiting on parts · due Dec 16", "now"], ["Body work", "todo"], ["Paint", "todo"], ["Reassembly + detail", "todo"]], "notes": [["Note from John Doe", "The headlight is back-ordered. We&#39;ll text you when it arrives."]], "files": [["estimate.pdf"]]}' style="border-top:1px solid #E4DFD2"><td style="padding:10px 6px;font-weight:600"><button aria-label="Show BA-0002 in the customer view" style="font:inherit;font-weight:700;background:none;border:0;padding:4px 0;color:#2E3A8C;text-decoration:underline;text-underline-offset:3px">BA-0002</button></td><td style="padding:10px 6px">Roe</td><td style="padding:10px 6px"><span style="background:#E9D8A6;color:#4A3B0E;padding:3px 9px;border-radius:99px;font-weight:600">Waiting parts</span></td><td style="padding:10px 6px">Dec 22</td></tr>
+<tr data-job='{"id": "BA-0003", "last": "Sample", "car": "2018 White Pickup", "sub": "Driver door dent · BA-0003", "ready": "Wed, Dec 16", "pct": "50%", "steps": [["Checked in · Dec 9", "done"], ["Estimate approved · Dec 9", "done"], ["Body work · today", "now"], ["Paint", "todo"], ["Detail", "todo"]], "notes": [["Note from John Doe", "Dent is pulled. Paint is scheduled for tomorrow."]], "files": [["estimate.pdf"], ["door_before.jpg"]]}' style="border-top:1px solid #E4DFD2"><td style="padding:10px 6px;font-weight:600"><button aria-label="Show BA-0003 in the customer view" style="font:inherit;font-weight:700;background:none;border:0;padding:4px 0;color:#2E3A8C;text-decoration:underline;text-underline-offset:3px">BA-0003</button></td><td style="padding:10px 6px">Sample</td><td style="padding:10px 6px"><span style="background:#DDE1F5;color:#1E2766;padding:3px 9px;border-radius:99px;font-weight:600">Body work</span></td><td style="padding:10px 6px">Dec 16</td></tr>
+<tr data-job='{"id": "BA-0004", "last": "Example", "car": "2022 Red Hatchback", "sub": "Rear bumper scuff · BA-0004", "ready": "Ready now", "pct": "100%", "steps": [["Checked in · Dec 4", "done"], ["Paint + clear coat · Dec 8", "done"], ["Reassembly + detail · Dec 9", "done"], ["Ready for pickup · today", "now"]], "notes": [["Note from John Doe", "All done. Pick up any time before 5:30 pm."]], "files": [["estimate.pdf"], ["after_1.jpg"]]}' style="border-top:1px solid #E4DFD2"><td style="padding:10px 6px;font-weight:600"><button aria-label="Show BA-0004 in the customer view" style="font:inherit;font-weight:700;background:none;border:0;padding:4px 0;color:#2E3A8C;text-decoration:underline;text-underline-offset:3px">BA-0004</button></td><td style="padding:10px 6px">Example</td><td style="padding:10px 6px"><span style="background:#D6EBDA;color:#1D4D27;padding:3px 9px;border-radius:99px;font-weight:600">Ready</span></td><td style="padding:10px 6px">Today</td></tr>
+<tr data-job='{"id": "BA-0005", "last": "Tester", "car": "2016 Gray Minivan", "sub": "Hail damage · BA-0005", "ready": "After estimate", "pct": "10%", "steps": [["Checked in · Dec 10", "done"], ["Writing estimate · today", "now"], ["Insurance approval", "todo"], ["Repair", "todo"]], "notes": [["Note from John Doe", "We&#39;re writing the estimate now. You&#39;ll get it by text."]], "files": []}' style="border-top:1px solid #E4DFD2"><td style="padding:10px 6px;font-weight:600"><button aria-label="Show BA-0005 in the customer view" style="font:inherit;font-weight:700;background:none;border:0;padding:4px 0;color:#2E3A8C;text-decoration:underline;text-underline-offset:3px">BA-0005</button></td><td style="padding:10px 6px">Tester</td><td style="padding:10px 6px"><span style="background:#ECE9E1;color:#3E4054;padding:3px 9px;border-radius:99px;font-weight:600">Estimate</span></td><td style="padding:10px 6px">—</td></tr>
+</tbody></table></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><button style="flex:1;font:inherit;font-weight:600;font-size:14px;padding:12px;border-radius:12px;border:0;background:#2E3A8C;color:#FFFFFF" data-msg="Demo: this would text the customer a status update.">Text customer an update</button><button style="flex:1;font:inherit;font-weight:600;font-size:14px;padding:12px;border-radius:12px;border:0;background:#E9D8A6;color:#1C1F3A" data-msg="Demo: this would move the selected car to its next stage.">Move to next stage</button></div>
+</section>
+</div>
+</div>
+</div>
+</body>
+</html>

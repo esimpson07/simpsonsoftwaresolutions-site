@@ -8,7 +8,12 @@ Static website for Simpson Software Solutions. Plain HTML, CSS and JavaScript wi
 index.html                 home page
 css/styles.css             all styles (colors are variables at the top)
 js/main.js                 mobile menu, footer year, demo dashboard animation
-demos/*.html               four demo pages (placeholders until the real demos are built)
+demos/<demo>/index.html    chooser page for each demo (food-truck, contractor,
+                           machine-dashboard, job-tracker)
+demos/<demo>/a|b|c.html    three versions of each demo, each an invented business
+demos/demo.css, demo.js    shared demo styles and behavior (forms, cart, sign-in,
+                           live sample data, CSV export). Nothing is sent anywhere.
+demos/*.html               old demo URLs, now redirects to the folders
 404.html                   page-not-found
 favicon.svg                tab icon (swap when the logo is ready)
 CNAME                      custom domain for GitHub Pages
@@ -50,6 +55,6 @@ Check GitHub's current Pages docs before setting DNS, in case the addresses chan
 ## Before launch
 
 - [ ] Set up the business email. Every contact link uses `hello@simpsonsoftwaresolutions.com`; change it in `index.html`, the `demos/` pages and `404.html` if you use another address.
-- [ ] Replace the four demo placeholder pages with the real demos.
+- [x] Replace the four demo placeholder pages with the real demos.
 - [ ] Swap `favicon.svg` for the logo once it exists.
 - [ ] Re-read the About section and prices.
