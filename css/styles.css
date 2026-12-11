@@ -171,6 +171,11 @@ p { margin: 0; }
 .back:hover { color: var(--accent); }
 
 /* Phone and small tablet */
+/* Good-fit list */
+.fit-list { display: flex; flex-wrap: wrap; gap: 16px; margin: 0; padding: 0; list-style: none; }
+.fit-list li { flex: 1 1 240px; min-width: 0; background: var(--white); border: 1px solid var(--line); padding: 24px; font-size: 17px; font-weight: 600; }
+.fit-list li::before { content: "■"; display: block; margin-bottom: 10px; color: var(--accent); font-size: 12px; }
+
 @media (max-width: 760px) {
   :root { --pad: 20px; }
   .nav-toggle { display: inline-flex; }
